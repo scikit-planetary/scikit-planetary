@@ -1,0 +1,6 @@
+README.md
+pyproject.toml
+scikit_planetary.egg-info/PKG-INFO
+scikit_planetary.egg-info/SOURCES.txt
+scikit_planetary.egg-info/dependency_links.txt
+scikit_planetary.egg-info/top_level.txt

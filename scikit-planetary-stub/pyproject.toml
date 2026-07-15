@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "scikit-planetary"
+version = "0.0.1"
+authors = [
+  { name="Aidan Gray", email="aidangray42@gmail.com" },
+]
+description = "A python toolkit for planetary science and spectrophotometric inversion"
+readme = "README.md"
+requires-python = ">=3.8"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+
+[project.urls]
+"Homepage" = "https://github.com/scikit-planetary"
